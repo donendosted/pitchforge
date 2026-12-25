@@ -1,0 +1,4 @@
+export type Status = "draft"|"analyzing"|"ready"|"generating"|"completed"|"failed";
+export type Scene = { _id?:string; order:number; title:string; narration:string; visualPrompt:string; duration:number; mediaType:"image"|"video"|"avatar"; transition?:string; status?:Status; generatedAssetUrl?:string; hedraJobId?:string; error?:string };
+export type Analysis = { purpose:string; problem:string; audience:string; features:string[]; architecture:string; technologies:string[]; differentiators:string[]; evidence:string[] };
+export type Project = { _id:string; repositoryUrl:string; repositoryOwner:string; repositoryName:string; description:string; status:Status; title:string; configuration:{style:string; duration:number; aspectRatio:string; language:string; voiceStyle:string; presenter:boolean; music:boolean}; repositoryMetadata?:Record<string,unknown>; repositoryAnalysis?:Analysis; scenes?:Scene[]; createdAt:string; updatedAt:string };
