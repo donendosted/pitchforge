@@ -1,0 +1,2 @@
+import { NextRequest } from "next/server";import { currentUserId } from "@/lib/auth";import { updateScene } from "@/lib/store";import { ok,fail } from "@/lib/api";
+export async function PATCH(req:NextRequest,{params}:{params:Promise<{id:string}>}){try{const result=await updateScene((await params).id,await currentUserId(),await req.json());return result?ok(result):fail(new Error("Scene not found"),404)}catch(e){return fail(e)}}

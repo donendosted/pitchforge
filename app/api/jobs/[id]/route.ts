@@ -1,0 +1,1 @@
+import { NextRequest } from "next/server";import { getGenerationStatus } from "@/lib/hedra";import { currentUserId } from "@/lib/auth";import {ok,fail} from "@/lib/api";export async function GET(_:NextRequest,{params}:{params:Promise<{id:string}>}){try{await currentUserId();return ok(await getGenerationStatus((await params).id))}catch(e){return fail(e)}}
