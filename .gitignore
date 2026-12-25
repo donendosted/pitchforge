@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js build output
+.next/
+out/
+build/
+
+# local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# generated media and worker scratch space
+generated/
+exports/
+tmp/
+*.mp4
+*.webm
+
+# logs
+*.log
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local tooling and OS files
+.DS_Store
+.idea/
+.vscode/
+*.tsbuildinfo
