@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@theme { --color-ink:#09090b; --color-panel:#111114; --color-line:#27272a; --color-violet:#8b5cf6; --color-cyan:#22d3ee; }
+* { box-sizing:border-box } html { background:#09090b } body { margin:0; background:#09090b; color:#f4f4f5; font-family:Arial, Helvetica, sans-serif; } 
+.grid-bg { background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px); background-size:38px 38px; }
+.panel { border:1px solid #27272a; background:#111114; border-radius:12px; } .muted { color:#a1a1aa } .eyebrow { color:#a78bfa; letter-spacing:.13em; text-transform:uppercase; font-size:11px; font-weight:700 } 
+.button { display:inline-flex; gap:8px; align-items:center; justify-content:center; border-radius:9px; padding:10px 15px; font-size:14px; font-weight:650; transition:.18s; cursor:pointer; } .button-primary { color:white; background:#7c3aed; border:1px solid #8b5cf6 } .button-primary:hover{ background:#6d28d9 }.button-secondary{color:#e4e4e7;background:#18181b;border:1px solid #3f3f46}.button-secondary:hover{background:#27272a}
+input,textarea,select { width:100%; background:#09090b; color:#f4f4f5; border:1px solid #3f3f46; border-radius:8px; padding:10px 12px; outline:none } input:focus,textarea:focus,select:focus { border-color:#8b5cf6; box-shadow:0 0 0 3px rgba(139,92,246,.12) }
