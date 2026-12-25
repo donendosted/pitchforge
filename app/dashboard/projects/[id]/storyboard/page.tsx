@@ -1,0 +1,1 @@
+import {currentUserId} from "@/lib/auth";import {getProject} from "@/lib/store";import {Storyboard} from "@/components/storyboard";import {notFound} from "next/navigation";export default async function Page({params}:{params:Promise<{id:string}>}){const p=await getProject((await params).id,await currentUserId());if(!p)notFound();return <Storyboard project={p}/>}
