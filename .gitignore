@@ -7,6 +7,9 @@ node_modules/
 .next/
 out/
 build/
+.turbo/
+.vercel/
+.swc/
 
 # local environment files and secrets
 .env
@@ -17,8 +20,11 @@ build/
 generated/
 exports/
 tmp/
+coverage/
 *.mp4
 *.webm
+*.mov
+*.avi
 
 # logs
 *.log
@@ -32,3 +38,8 @@ yarn-error.log*
 .idea/
 .vscode/
 *.tsbuildinfo
+
+# Provider and local runtime state
+.convex/
+convex/_generated/ai/
+.sentryclirc
