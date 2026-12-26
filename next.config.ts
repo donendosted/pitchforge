@@ -1,3 +1,4 @@
 import type { NextConfig } from "next";
-const nextConfig: NextConfig = { serverExternalPackages: ["mongoose", "cloudinary"] };
-export default nextConfig;
+import { withSentryConfig } from "@sentry/nextjs/config";
+const nextConfig: NextConfig = { serverExternalPackages: ["cloudinary"] };
+export default withSentryConfig(nextConfig, { org: process.env.SENTRY_ORG, project: process.env.SENTRY_PROJECT, authToken: process.env.SENTRY_AUTH_TOKEN, silent: !process.env.CI, tunnelRoute: "/monitoring" });
